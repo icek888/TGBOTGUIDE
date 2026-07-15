@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>TGBOTGUIDE Promo</title>
+<style>
+@page {
+  size: A4;
+  margin: 0;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 210mm;
+  height: 297mm;
+  font-family: "Inter", "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+  background: #0b0d12;
+  color: #f4f6fb;
+  overflow: hidden;
+}
+.page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  padding: 18mm 20mm 22mm;
+  background: radial-gradient(circle at 100% 0%, rgba(56,189,248,0.10) 0%, transparent 45%),
+              radial-gradient(circle at 0% 100%, rgba(129,140,248,0.08) 0%, transparent 40%),
+              linear-gradient(180deg, #0b0d12 0%, #11141c 100%);
+}
+.accent-line {
+  width: 45mm;
+  height: 1.5mm;
+  background: #38bdf8;
+  margin-bottom: 4mm;
+}
+.label {
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #38bdf8;
+  text-transform: uppercase;
+  margin-bottom: 3mm;
+}
+h1 {
+  font-size: 34pt;
+  line-height: 1.05;
+  margin: 0 0 2mm;
+  font-weight: 800;
+}
+h1 span { color: #38bdf8; }
+.subtitle {
+  font-size: 13pt;
+  color: #a7afbe;
+  margin-bottom: 7mm;
+}
+.description {
+  font-size: 10.5pt;
+  line-height: 1.55;
+  color: #a7afbe;
+  max-width: 160mm;
+  margin-bottom: 10mm;
+}
+.features {
+  display: flex;
+  gap: 4mm;
+  margin-bottom: 12mm;
+}
+.feature {
+  flex: 1;
+  background: rgba(22,26,36,0.85);
+  border: 0.5pt solid #2a3142;
+  border-radius: 4mm;
+  padding: 5mm 4mm;
+  min-height: 27mm;
+}
+.feature-icon {
+  width: 7mm;
+  height: 7mm;
+  background: rgba(56,189,248,0.12);
+  border-radius: 1.5mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 3mm;
+  font-size: 12pt;
+}
+.feature h3 {
+  font-size: 10.5pt;
+  margin: 0 0 2mm;
+  color: #f4f6fb;
+}
+.feature p {
+  font-size: 8.5pt;
+  margin: 0;
+  color: #6c7485;
+  line-height: 1.35;
+}
+.section-label {
+  font-size: 8.5pt;
+  letter-spacing: 1.5px;
+  color: #6c7485;
+  text-transform: uppercase;
+  margin-bottom: 2mm;
+}
+.section-line {
+  width: 100%;
+  height: 0.4pt;
+  background: #2a3142;
+  margin-bottom: 6mm;
+}
+.architecture {
+  margin-bottom: 10mm;
+}
+.arch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4mm;
+}
+.arch-box {
+  background: rgba(22,26,36,0.85);
+  border: 0.5pt solid #2a3142;
+  border-radius: 3mm;
+  padding: 4mm 5mm;
+  text-align: center;
+  font-size: 9.5pt;
+  font-weight: 700;
+  min-width: 42mm;
+}
+.arch-arrow {
+  color: #38bdf8;
+  font-size: 14pt;
+  font-weight: 700;
+}
+.arch-row.second {
+  justify-content: center;
+  gap: 10mm;
+}
+.cta {
+  background: rgba(22,26,36,0.90);
+  border: 1pt solid #38bdf8;
+  border-radius: 5mm;
+  padding: 7mm 8mm;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8mm;
+}
+.cta-text h2 {
+  font-size: 14pt;
+  color: #38bdf8;
+  margin: 0 0 3mm;
+}
+.cta-text p {
+  font-size: 9.5pt;
+  color: #a7afbe;
+  margin: 0 0 2mm;
+  line-height: 1.4;
+}
+.cta-link {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #38bdf8;
+  text-decoration: underline;
+}
+.qr {
+  width: 22mm;
+  height: 22mm;
+  flex-shrink: 0;
+  margin-left: 5mm;
+}
+.qr img { width: 100%; height: 100%; }
+.footer {
+  position: absolute;
+  bottom: 10mm;
+  left: 20mm;
+  right: 20mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8pt;
+  color: #6c7485;
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="accent-line"></div>
+  <div class="label">Инфопродукт 2026</div>
+
+  <h1>Твой первый<br><span>Telegram AI Bot</span></h1>
+  <div class="subtitle">Установка · Гайд · Использование</div>
+
+  <div class="description">
+    Готовый шаблон бота-эксперта с искусственным интеллектом, монетизацией через Telegram Stars
+    и контролируемыми источниками данных. Всё в одной странице: тёмная тема, плавные анимации,
+    hover-эффекты, анимированные диаграммы архитектуры и якорная навигация.
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">🤖</div>
+      <h3>AI-ответы</h3>
+      <p>OpenRouter / Z.ai / Ollama Cloud</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">⭐</div>
+      <h3>Telegram Stars</h3>
+      <p>Монетизация без мерчанта</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">📺</div>
+      <h3>YouTube + RSS</h3>
+      <p>Белый список источников</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🐳</div>
+      <h3>Docker</h3>
+      <p>One-command deploy</p>
+    </div>
+  </div>
+
+  <div class="section-label">Архитектура</div>
+  <div class="section-line"></div>
+
+  <div class="architecture">
+    <div class="arch-row">
+      <div class="arch-box">👤 Пользователь Telegram</div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-box">🤖 aiogram Bot</div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-box">🧠 LLM API</div>
+    </div>
+    <div class="arch-row second">
+      <div class="arch-box">⭐ Telegram Stars</div>
+      <div class="arch-box">⚡ Redis FSM</div>
+      <div class="arch-box">🐘 PostgreSQL</div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="cta-text">
+      <h2>СКАЧАЙ ПОЛНЫЙ ГАЙД И ИСХОДНИКИ</h2>
+      <p>Репозиторий содержит HTML-гайд, исходный код бота, Docker-конфигурацию и инструкции по запуску.</p>
+      <p>Кликни по ссылке или отсканируй QR-код.</p>
+      <div class="cta-link">github.com/icek888/TGBOTGUIDE</div>
+    </div>
+    <div class="qr">
+      <img src="data:image/png;base64,QR_PLACEHOLDER" alt="QR">
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>© 2026 icek888 · Telegram AI Bot · Все материалы для образовательных целей</span>
+    <span>Made with Hermes Agent</span>
+  </div>
+</div>
+</body>
+</html>
