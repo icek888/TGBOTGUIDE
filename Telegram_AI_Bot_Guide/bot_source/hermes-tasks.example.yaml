@@ -1,0 +1,23 @@
+# Hermes-задачи для разработчика
+
+# 1. Мониторинг здоровья бота: каждые 5 минут проверяем /health
+- name: bot-health-check
+  schedule: "*/5 * * * *"
+  script: |
+    curl -fsS http://localhost:8080/health || \
+    docker compose -f /opt/bot/docker-compose.yml restart bot
+
+# 2. Ежедневный бэкап PostgreSQL
+- name: bot-pg-backup
+  schedule: "0 3 * * *"
+  script: |
+    mkdir -p /backups/bot
+    docker exec bot-db-1 pg_dump -U postgres botdb | gzip > /backups/bot/botdb-$(date +%F).sql.gz
+
+# 3. Алерт в Telegram, если бот недоступен
+- name: bot-down-alert
+  schedule: "*/5 * * * *"
+  deliver: telegram
+  no_agent: true
+  script: |
+    curl -fsS http://localhost:8080/health || echo "⚠️ Бот недоступен: $(date)"

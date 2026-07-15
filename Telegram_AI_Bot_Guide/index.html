@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Твой первый Telegram AI Bot — Установка, Гайд, Использование</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="theme-dark">
+  <div class="stars-bg" aria-hidden="true"></div>
+
+  <!-- Floating Nav -->
+  <nav class="nav-glass" id="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#hero">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Telegram AI Bot</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#install">Установка</a></li>
+        <li><a href="#main">Гайд</a></li>
+        <li><a href="#usage">Использование</a></li>
+        <li><a href="#security">Безопасность</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Progress line -->
+  <div class="progress-line" id="progressLine"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">Инфопродукт · 2026</div>
+          <h1 class="hero-title">
+            Твой первый<br>
+            <span class="gradient-text">Telegram AI Bot</span>
+          </h1>
+          <p class="hero-lead">
+            Готовый шаблон бота-эксперта с искусственным интеллектом,
+            оплатой Telegram Stars и контролируемыми источниками данных.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#install">Начать установку</a>
+            <a class="btn btn-ghost" href="#main">Изучить архитектуру</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-value">3</span>
+              <span class="stat-label">гайда в одном</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">0</span>
+              <span class="stat-label">нужен мерчант</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">∞</span>
+              <span class="stat-label">масштаб ниш</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-1">
+          <div class="orbit">
+            <div class="orbit-center">
+              <span class="orbit-logo">🤖</span>
+            </div>
+            <div class="orbit-ring ring-1">
+              <span class="satellite">TG</span>
+              <span class="satellite">LLM</span>
+              <span class="satellite">DB</span>
+            </div>
+            <div class="orbit-ring ring-2">
+              <span class="satellite">RSS</span>
+              <span class="satellite">YT</span>
+              <span class="satellite">★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span class="mouse"></span>
+        <span>Листай вниз</span>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="section" id="install">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-number">01</span>
+          <h2 class="section-title">Установка</h2>
+          <p class="section-desc">Развёртывание на Linux, Windows и macOS. Docker · Python · PostgreSQL · Redis.</p>
+        </header>
+
+        <div class="cards-grid reveal">
+          <div class="info-card">
+            <div class="card-icon">🐧</div>
+            <h3>Linux</h3>
+            <p>Ubuntu / Debian — рекомендуемая production-платформа.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">⊞</div>
+            <h3>Windows</h3>
+            <p>Windows 10/11 или Server 2019+ через Docker Desktop + WSL2.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🍎</div>
+            <h3>macOS</h3>
+            <p>Ventura / Sonoma / Sequoia через Homebrew и Docker.</p>
+          </div>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Требования</h3>
+          <ul class="check-list">
+            <li>Telegram-аккаунт и @BotFather для создания бота</li>
+            <li>API-ключ LLM-провайдера (OpenRouter / Z.ai / Ollama Cloud)</li>
+            <li>VPS/хостинг: минимум 1 CPU, 2 GB RAM, 10 GB SSD</li>
+            <li>Базовые знания командной строки и Docker</li>
+          </ul>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Системные требования</h3>
+          <div class="responsive-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Компонент</th><th>Минимум</th><th>Рекомендуется</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>ОС</td><td>Ubuntu 22.04 / Win 10 / macOS 13</td><td>Ubuntu 24.04 LTS</td></tr>
+                <tr><td>CPU</td><td>1 ядро</td><td>2+ ядра</td></tr>
+                <tr><td>RAM</td><td>2 GB</td><td>4 GB</td></tr>
+                <tr><td>Диск</td><td>10 GB SSD</td><td>20 GB SSD</td></tr>
+                <tr><td>Docker</td><td>24.0+</td><td>latest</td></tr>
+                <tr><td>Python</td><td>3.10+</td><td>3.11–3.12</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <article class="step reveal">
+            <span class="step-marker">1</span>
+            <div class="step-body">
+              <h3>Подготовка ОС</h3>
+              <div class="tabbed-code">
+                <div class="tab-buttons">
+                  <button class="tab-btn active" data-tab="linux-prep">Linux</button>
+                  <button class="tab-btn" data-tab="win-prep">Windows</button>
+                  <button class="tab-btn" data-tab="mac-prep">macOS</button>
+                </div>
+                <div class="tab-content active" id="linux-prep">
+                  <pre><code class="language-bash">sudo apt update && sudo apt upgrade -y
+sudo apt install -y curl git vim htop docker.io docker-compose-plugin
+sudo systemctl enable docker --now
+sudo usermod -aG docker $USER
+newgrp docker</code></pre>
+                  <button class="copy-btn" data-copy>Копировать</button>
+                </div>
+                <div class="tab-content" id="win-prep">
+                  <pre><code class="language-powershell"># PowerShell (Administrator)
+wsl --install -d Ubuntu-24.04
+wsl --set-default-version 2</code></pre>
+                  <p class="tab-note">Установите Docker Desktop с WSL2 backend, Git for Windows и Windows Terminal.</p>
+                  <button class="copy-btn" data-copy>Копировать</button>
+                </div>
+                <div class="tab-content" id="mac-prep">
+                  <pre><code class="language-bash">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew install --cask docker
+brew install git</code></pre>
+                  <button class="copy-btn" data-copy>Копировать</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-marker">2</span>
+            <div class="step-body">
+              <h3>Создание Telegram-бота</h3>
+              <ol class="ordered-list">
+                <li>Напишите @BotFather, отправьте <code>/newbot</code>, укажите имя и username.</li>
+                <li>Скопируйте токен — он выглядит как <code>123456:ABC-DEF...</code></li>
+                <li>Включите Telegram Payments: <code>/mybots</code> → ваш бот → Payments → Telegram Stars → XTR.</li>
+              </ol>
+              <div class="callout callout-warn">
+                <strong>Важно:</strong> не публикуйте токен в репозиториях и чатах. Храните только в <code>.env</code>.
+              </div>
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-marker">3</span>
+            <div class="step-body">
+              <h3>Клонирование и настройка</h3>
+              <pre><code class="language-bash">git clone https://github.com/icek888/telegram-ai-bot.git
+cd telegram-ai-bot/code
+cp .env.example .env
+nano .env</code></pre>
+              <button class="copy-btn" data-copy>Копировать</button>
+              <h4>Пример .env</h4>
+              <pre><code class="language-env">BOT_TOKEN=123456789:ABCDEF...your_token
+ADMIN_IDS=123456789
+OPENROUTER_API_KEY=sk-or-v1-...
+DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/botdb
+REDIS_URL=redis://redis:6379/0</code></pre>
+              <button class="copy-btn" data-copy>Копировать</button>
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-marker">4</span>
+            <div class="step-body">
+              <h3>Запуск через Docker Compose</h3>
+              <pre><code class="language-bash">docker compose up -d --build
+docker compose ps
+docker compose logs -f bot</code></pre>
+              <button class="copy-btn" data-copy>Копировать</button>
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-marker">5</span>
+            <div class="step-body">
+              <h3>Проверка работы</h3>
+              <ul class="check-list">
+                <li>Откройте Telegram, найдите своего бота.</li>
+                <li>Отправьте <code>/start</code> — должен прийти профиль и баланс.</li>
+                <li>Отправьте <code>/buy</code> — появится меню пополнения Stars.</li>
+                <li>Отправьте <code>/ask Привет</code> — бот ответит через LLM.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Troubleshooting</h3>
+          <div class="responsive-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Проблема</th><th>Решение</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Бот не отвечает</td><td>Проверьте BOT_TOKEN и логи <code>docker compose logs -f bot</code></td></tr>
+                <tr><td>Ошибка подключения к БД</td><td>Убедитесь, что контейнер <code>db</code> запущен и DATABASE_URL корректен</td></tr>
+                <tr><td>LLM не отвечает</td><td>Проверьте OPENROUTER_API_KEY и баланс на OpenRouter</td></tr>
+                <tr><td>Stars не работают</td><td>Включите Payments в @BotFather и выберите XTR</td></tr>
+                <tr><td>Permission denied</td><td>Убедитесь, что пользователь в группе docker</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Guide -->
+    <section class="section section-alt" id="main">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-number">02</span>
+          <h2 class="section-title">Подробный гайд</h2>
+          <p class="section-desc">Архитектура · AI · Stars · YouTube/RSS · Hermes · Безопасность · Деплой</p>
+        </header>
+
+        <div class="content-block reveal">
+          <h3>Что вы получаете</h3>
+          <p>Готовый шаблон Telegram-бота эксперт-ассистента с монетизацией через Telegram Stars. Бот отвечает через LLM, суммирует YouTube-видео, собирает новости по RSS и работает как SaaS-продукт.</p>
+          <div class="responsive-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Модуль</th><th>Технология</th><th>Назначение</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Telegram API</td><td>aiogram 3.x</td><td>Обработка сообщений, кнопок, оплаты</td></tr>
+                <tr><td>FSM/состояния</td><td>Redis</td><td>Хранение контекста диалога</td></tr>
+                <tr><td>База данных</td><td>PostgreSQL + SQLAlchemy async</td><td>Пользователи, баланс, логи</td></tr>
+                <tr><td>LLM</td><td>OpenRouter / Z.ai / Ollama</td><td>Ответы на вопросы</td></tr>
+                <tr><td>Оплата</td><td>Telegram Stars (XTR)</td><td>Монетизация без мерчанта</td></tr>
+                <tr><td>Видео</td><td>youtube-transcript-api</td><td>Субтитры и суммаризация</td></tr>
+                <tr><td>Новости</td><td>feedparser</td><td>RSS-дайджест из белого списка</td></tr>
+                <tr><td>DevOps</td><td>Hermes Agent + Docker</td><td>Деплой, мониторинг, бэкапы</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Архитектура</h3>
+          <div class="architecture-diagram">
+            <div class="arch-node user-node">
+              <span class="node-icon">👤</span>
+              <span class="node-label">Пользователь Telegram</span>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-row">
+              <div class="arch-node bot-node">
+                <span class="node-icon">🤖</span>
+                <span class="node-label">aiogram Bot</span>
+              </div>
+              <div class="arch-node redis-node">
+                <span class="node-icon">⚡</span>
+                <span class="node-label">Redis FSM</span>
+              </div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-row">
+              <div class="arch-node auth-node">
+                <span class="node-icon">🔐</span>
+                <span class="node-label">AuthMiddleware</span>
+              </div>
+              <div class="arch-node db-node">
+                <span class="node-icon">🐘</span>
+                <span class="node-label">PostgreSQL</span>
+              </div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-row">
+              <div class="arch-node llm-node">
+                <span class="node-icon">🧠</span>
+                <span class="node-label">LLM API</span>
+              </div>
+              <div class="arch-node pay-node">
+                <span class="node-icon">⭐</span>
+                <span class="node-label">Telegram Stars</span>
+              </div>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li>Все обработчики изолированы в <code>handlers/</code>.</li>
+            <li>Middleware авторизации создаёт пользователя при каждом событии.</li>
+            <li>LLM-запросы идут через сервисную обёртку <code>services/ai.py</code>.</li>
+            <li>Внешние источники ограничены белым списком.</li>
+          </ul>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>AI-ядро</h3>
+          <div class="cards-grid small">
+            <div class="info-card">
+              <h4>OpenRouter</h4>
+              <p>Много моделей, один ключ.</p>
+            </div>
+            <div class="info-card">
+              <h4>Z.ai</h4>
+              <p>GLM-5.x, дешёвые запросы.</p>
+            </div>
+            <div class="info-card">
+              <h4>Ollama Cloud</h4>
+              <p>Локальные модели в облаке.</p>
+            </div>
+          </div>
+          <h4>Пример запроса</h4>
+          <pre><code class="language-python">from openai import AsyncOpenAI
+
+client = AsyncOpenAI(
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.getenv("OPENROUTER_API_KEY"),
+)
+
+response = await client.chat.completions.create(
+    model="openai/gpt-4o-mini",
+    messages=[
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": question},
+    ],
+    temperature=0.7,
+    max_tokens=1024,
+)
+return response.choices[0].message.content</code></pre>
+          <button class="copy-btn" data-copy>Копировать</button>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Telegram Stars — оплата</h3>
+          <p>Telegram Stars (XTR) — внутренняя валюта Telegram. Пользователь покупает Stars в приложении и платит ими за товары.</p>
+          <ul class="check-list">
+            <li>Не нужен мерчант, банк, юрлицо.</li>
+            <li>Работает в большинстве стран.</li>
+            <li>Комиссия Telegram зависит от платформы.</li>
+            <li>Вывод через Telegram или Fragment.</li>
+          </ul>
+          <h4>Реализация в aiogram</h4>
+          <pre><code class="language-python">from aiogram import Router, F
+from aiogram.types import LabeledPrice, PreCheckoutQuery, Message
+
+PACKAGES = {
+    "stars_100": LabeledPrice(label="100 Stars", amount=100),
+    "stars_500": LabeledPrice(label="500 Stars", amount=500),
+}
+
+@router.message(F.text == "/buy")
+async def cmd_buy(message: Message, bot: Bot):
+    await bot.send_invoice(
+        chat_id=message.chat.id,
+        title="100 Stars",
+        description="Пополнение баланса бота",
+        payload="stars_100",
+        provider_token="",  # XTR — пустой
+        currency="XTR",
+        prices=[PACKAGES["stars_100"]],
+    )</code></pre>
+          <button class="copy-btn" data-copy>Копировать</button>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Hermes-задачи для разработчика</h3>
+          <p>Hermes Agent — твой инструмент разработчика. Он управляет деплоем, мониторингом и бэкапами, но не лезет в бизнес-логику бота.</p>
+          <pre><code class="language-yaml">- name: bot-health-check
+  schedule: "*/5 * * * *"
+  script: |
+    curl -f http://localhost:8080/health || \
+    docker compose -f /opt/bot/docker-compose.yml restart bot
+
+- name: bot-backup-db
+  schedule: "0 4 * * *"
+  script: |
+    docker exec bot-db pg_dump -U postgres botdb > \
+    /backups/botdb_$(date +%F).sql
+
+- name: bot-update
+  schedule: "0 6 * * 1"
+  script: |
+    cd /opt/bot && git pull && docker compose up -d --build</code></pre>
+          <button class="copy-btn" data-copy>Копировать</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usage -->
+    <section class="section" id="usage">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Использование</h2>
+          <p class="section-desc">Команды бота · админ-панель · монетизация · типичные сценарии.</p>
+        </header>
+
+        <div class="content-block reveal">
+          <h3>Команды бота</h3>
+          <div class="command-grid">
+            <div class="command-card">
+              <code>/start</code>
+              <span>Профиль, баланс Stars, подписка</span>
+            </div>
+            <div class="command-card">
+              <code>/ask &lt;вопрос&gt;</code>
+              <span>AI-ответ через LLM</span>
+            </div>
+            <div class="command-card">
+              <code>/summarize &lt;video_id&gt;</code>
+              <span>Суммаризация YouTube</span>
+            </div>
+            <div class="command-card">
+              <code>/news</code>
+              <span>Дайджест RSS из белого списка</span>
+            </div>
+            <div class="command-card">
+              <code>/buy</code>
+              <span>Меню пополнения Stars</span>
+            </div>
+            <div class="command-card">
+              <code>/stats</code>
+              <span>Админ-статистика</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Бизнес-модели</h3>
+          <div class="cards-grid">
+            <div class="info-card accent-1">
+              <div class="card-icon">⭐</div>
+              <h3>Pay-per-request</h3>
+              <p>Списывай Stars за каждый AI-ответ или суммаризацию видео.</p>
+            </div>
+            <div class="info-card accent-2">
+              <div class="card-icon">📅</div>
+              <h3>Подписка</h3>
+              <p>Недельная/месячная подписка на безлимитные запросы.</p>
+            </div>
+            <div class="info-card accent-3">
+              <div class="card-icon">🎁</div>
+              <h3>Пакеты</h3>
+              <p>Продавай пакеты по 100 / 500 / 1000 Stars со скидкой.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Сценарий: AI-эксперт для YouTube</h3>
+          <ol class="ordered-list">
+            <li>Пользователь присылает ссылку на YouTube-видео.</li>
+            <li>Бот извлекает субтитры через <code>youtube-transcript-api</code>.</li>
+            <li>Субтитры отправляются в LLM с промптом «сделай конспект».</li>
+            <li>Результат возвращается пользователю.</li>
+            <li>Списывается 5 Stars за каждую суммаризацию.</li>
+          </ol>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Сценарий: новостной дайджест</h3>
+          <ol class="ordered-list">
+            <li>В <code>.env</code> задан белый список RSS-лент.</li>
+            <li>Пользователь отправляет <code>/news</code>.</li>
+            <li>Бот собирает последние публикации через <code>feedparser</code>.</li>
+            <li>LLM формирует краткий брифинг.</li>
+            <li>Результат отправляется в Telegram.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section class="section section-alt" id="security">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-number">04</span>
+          <h2 class="section-title">Безопасность</h2>
+          <p class="section-desc">Как не слить ключи и не дать пользователям сломать бота.</p>
+        </header>
+
+        <div class="cards-grid reveal">
+          <div class="info-card">
+            <div class="card-icon">🔑</div>
+            <h3>API-ключи</h3>
+            <p>Только в <code>.env</code>. Никогда в коде, никогда в логах.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🌐</div>
+            <h3>Внешние URL</h3>
+            <p>Принимаем только video_id и URL из белого списка RSS.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🛡️</div>
+            <h3>Rate limit</h3>
+            <p>Логирование каждого запроса и лимиты на пользователя.</p>
+          </div>
+        </div>
+
+        <div class="content-block reveal">
+          <h3>Чек-лист перед публикацией</h3>
+          <ul class="check-list">
+            <li>Убрать <code>.env</code> из репозитория — добавить в <code>.gitignore</code>.</li>
+            <li>Включить логирование ошибок, но без токенов.</li>
+            <li>Настроить firewall: только 443 и SSH/Tailscale.</li>
+            <li>Регулярно обновлять Docker-образы и зависимости.</li>
+            <li>Делать бэкапы БД перед обновлениями.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer reveal">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">Telegram AI Bot</span>
+          <p class="footer-copy">Инфопродукт · 2026</p>
+        </div>
+        <div class="footer-actions">
+          <a class="btn btn-primary" href="#install">Начать</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+  <script src="assets/app.js"></script>
+</body>
+</html>
